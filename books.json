@@ -1,0 +1,9 @@
+[
+    {
+        "title": "ABC",
+        "author": "ABC",
+        "book_id": "1234",
+        "total_copies": 5,
+        "available_copies": 5
+    }
+]
